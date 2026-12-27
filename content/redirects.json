@@ -18,5 +18,25 @@
     "source": "/category/uncategorized",
     "destination": "/blog",
     "permanent": true
+  },
+  {
+    "source": "/casual-hairstyle",
+    "destination": "/blog",
+    "permanent": true
+  },
+  {
+    "source": "/summer-vibes",
+    "destination": "/blog",
+    "permanent": true
+  },
+  {
+    "source": "/manicure-ideas",
+    "destination": "/blog",
+    "permanent": true
+  },
+  {
+    "source": "/autumn-vibes",
+    "destination": "/blog",
+    "permanent": true
   }
 ]

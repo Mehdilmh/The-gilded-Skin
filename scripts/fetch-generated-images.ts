@@ -51,7 +51,7 @@ async function main() {
     const record = registry.find((r) => r.src === src);
     if (record) {
       Object.assign(record, { width, height });
-      if (typeof record.notes === "string") record.notes = record.notes.replace(/ Interim 768px preview.*$/, "");
+      if (typeof record.notes === "string") record.notes = record.notes.replace(/ Interim (768px|low-resolution) preview.*$/, "");
     }
     else console.warn(`warn  ${entry.file}: no record in content/images.json`);
     console.log(`saved ${entry.file} (${width}×${height})`);
